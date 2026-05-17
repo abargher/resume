@@ -1,0 +1,270 @@
+%-------------------------
+% Resume in Latex
+% Author : Alec Bargher
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% only for pdflatex
+% \input{glyphtounicode}
+
+% fontawesome
+\usepackage{fontawesome5}
+
+% fixed width
+\usepackage[scale=0.90,lf]{FiraMono}
+
+% light-grey
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+\DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
+\DeclareTextFontCommand{\texteb}{\ebseries}
+
+% custom underilne
+\usepackage{contour}
+\usepackage[normalem]{ulem}
+\renewcommand{\ULdepth}{1.8pt}
+\contourlength{0.8pt}
+\newcommand{\myuline}[1]{%
+  \uline{\phantom{#1}}%
+  \llap{\contour{white}{#1}}%
+}
+
+
+% custom font: helvetica-style
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault} 
+%% Only if the base font of the document is to be sans serif
+\usepackage[T1]{fontenc}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting - serif
+% \titleformat{\section}{
+%   \vspace{2pt} \scshape \raggedright\large % header section
+% }{}{0em}{}[\color{black} \titlerule \vspace{-5pt}]
+
+% TODO EBSERIES
+% sans serif sections
+\titleformat {\section}{
+    \bfseries \vspace{2pt} \raggedright \large % header section
+}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-4pt}]
+
+% only for pdflatex
+% Ensure that generate pdf is machine readable/ATS parsable
+% \pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\ % top row of resume entry
+      \textit{#3} & {\color{dark-grey} \small #4}\\ % second row of resume entry
+    \end{tabular*}\vspace{-4pt}
+}
+\newcommand{\resumeSubheadingDual}[6]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\ % top row of resume entry
+      \textit{#3} & {\color{dark-grey} \small #4}\\ % second row of resume entry
+      \textit{#5} & {\color{dark-grey} \small #6}\\ % third row of resume entry
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & {\color{dark-grey}\small #2} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% CHANGED default leftmargin  0.15 in
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+\color{text-grey}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Alec Bargher} \\ \vspace{5pt}
+    \small \faPhone* \texttt{630-286-9628} \hspace{1pt} $|$
+    \hspace{1pt} \faEnvelope \hspace{2pt} \texttt{abargher@gmail.com} \hspace{1pt} $|$ 
+    \hspace{1pt} \faGithub \hspace{2pt} \href{https://github.com/abargher}{\texttt{abargher}} \hspace{1pt} $|$
+    \hspace{1pt} \faMapMarker* \hspace{2pt}\texttt{Chicago, IL}
+    % \\ \vspace{-3pt}
+\end{center}
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Google}{June 2024 -- September 2024}
+      {Software Engineering Intern}{Sunnyvale, CA}
+      \resumeItemListStart
+        \resumeItem{Designed a CLI interface using Python to seamlessly debug programs on ChromeOS devices with LLDB;\@ configured Bash build scripts, resulting in a \textasciitilde40\% reduction in LLDB code size for space-limited devices; wrote integration tests in Go within existing toolchain and test infrastructure }
+        \resumeItem{Authored clear, thorough design documents to guide implementation and gather feedback on testing and CLI tool}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {University of Chicago Computer Science Department}{March 2022 -- June 2025}
+      {Teaching Assistant for Networks, Software Development, Intro. CS I \& II, Systems I \& II}{Chicago, IL}
+      \resumeItemListStart
+        \resumeItem{As a senior developer for three student teams, reviewed student pull requests and guided sprint planning}
+        \resumeItem{Held 3-5 weekly office hours for 1 on 1 help in intro and advanced network concepts; Taught two weekly labs of \textasciitilde15 students on exercises in small groups, responded actively to hundreds of questions on an online course forum}
+        \resumeItem{Developed an automated grading system in Python, Bash, and C to assess \textasciitilde180 students' assignments in C weekly}
+        \resumeItem{Graded student work in Python, C, and Racket with individual comments for improvement in programming skills}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Google}{June 2023 -- September 2023}
+      {STEP Intern}{Kirkland, WA}
+      \resumeItemListStart
+        \resumeItem{Designed an end-to-end system in Python and with Protocol Buffers to intelligently select one of many scenarios and batch generate corresponding tracking bugs in Issue Tracker for steps in a new product qualification/testing process, automating a critical process to save future engineering time; collaborated with a team of 15 engineers }
+        \resumeItem{Deployed an existing internal distributed database solution to store critical metadata and generated bug IDs}
+        \resumeItem{Delivered an informative tech-talk to team to share benefits of the database technology and warn of potential roadblocks, easing future team members' implementations of the tech}
+        \resumeItem{Defended design decisions for implementation approaches throughout the project, including proposing a refactor and modification to another team's existing codebase to allow for code reuse in our novel project}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+
+\section{PROJECTS}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\href{https://upper-management.itch.io/greenspace-llc-all-rights-reserved}
+          {\textit{\textbf{GreenSpace, LLC (All Rights Reserved)}}}
+          \href{https://github.com/abargher/greenspace-llc}{\textbf{(source code)}}
+          - UChicago Game Design Game Jam}
+          {January 2025}
+          \resumeItemListStart
+            \resumeItem{Directed technical and UI design and implemented an interactive point-and-click narrative game with C\# and the Godot game engine. Integrated art, music, sounds, and programming from teammates within a 72 hour timeframe.  }
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\href{https://github.com/abargher/asquaredos}
+          {\textbf{A$^2$OS: a timesharing kernel for RP2040 microcontrollers}}
+          - Advanced OS}
+          {September - December 2024}
+          \resumeItemListStart
+            \resumeItem{Using C and Assembly, designed and implemented context switching, linked list and zone-based memory allocators, interrupt handlers, and a virtual memory system allowing for address space isolation between user programs}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{GoLite Compiler}
+          - Compilers}
+          {January - March 2025}
+          \resumeItemListStart
+            \resumeItem{Using C and Assembly, designed and implemented context switching, linked list and zone-based memory allocators, interrupt handlers, and a virtual memory system allowing for address space isolation between user programs}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\href{https://15kidsin10trenchcoats.itch.io/entrenched}
+          {\textbf{\textit{Entrenched}: an infinite runner game}}
+          \href{https://github.com/abargher/entrenched}{\textbf{(source code)}}
+          - UChicago Game Design Game Jam}
+          {January 2024}
+          \resumeItemListStart
+            \resumeItem{Over a 72-hour Game Jam period, led technical design and programmed a full game using Unity Game Engine and C\# scripts. Rapidly integrated art, music, and UI assets from team members into a full game prototype which embodied our themes, while constantly considering scope to achieve final product in the very short timeframe.}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+          {\href{https://abargher.github.io/sound-img-project/}
+          {\textbf{Cosmic Composer: an algorithmic instrument/ visualizer}}
+          - Sound/Image Mapping}
+          {May 2024}
+          \resumeItemListStart
+            \resumeItem{Designed a randomized ``online instrument'' with a user input and audio reactive visualization in JavaScript, HTML, CSS, and GLSL shaders, using a game controller input to influence notes and sound/visual effect transformations}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+
+%-----------EDUCATION-----------
+\section {EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheadingDual
+      {University of Chicago}{3.8/4.0 | September 2021 -- June 2025}
+      {Master of Science in Computer Science (Joint BS/MS program)}{Chicago, IL}
+      {Bachelor of Science in Computer Science, specialization in Computer Systems}{Chicago, IL}
+      	\resumeItemListStart
+    	\resumeItem {\textbf{Coursework}: Operating Systems, Architecture, Networks, Compilers, Distributed Systems, Databases, Security}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{SKILLS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Languages}      {: Ruby, TypeScript, SQL, C, Python, Rust, Go, C\#, CUDA, Bash, Swift, SwiftUI, Haskell, SML}\vspace{2pt} \\
+     \textbf{Frameworks/DBs} {: Rails, Vue.js, GraphQL, PostgreSQL, Redis, Flask, Django} \\
+     \textbf{Tools}          {: Linux, Git, GitLab, Docker, AWS, GCP, KiCAD}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
